@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#A0A0A0</color>
+    <color name="grey">#404040</color>
+    <color name="serenity">#b4c8ea</color>
+    <color name="RoseQuartz">#ffdcdb</color>
+
+</resources>
